@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <!-- Subtle circular aura -->
+  <circle cx="200" cy="200" r="140" fill="#10b981" opacity="0.06" />
+  <circle cx="200" cy="200" r="100" fill="#10b981" opacity="0.08" />
+
+  <!-- Accent particles -->
+  <circle cx="100" cy="140" r="5" fill="#10b981" opacity="0.35" />
+  <circle cx="310" cy="160" r="6" fill="#10b981" opacity="0.3" />
+  <circle cx="110" cy="280" r="4" fill="#10b981" opacity="0.3" />
+  <circle cx="290" cy="290" r="5" fill="#10b981" opacity="0.4" />
+
+  <!-- Shield Base -->
+  <g transform="translate(130, 95)">
+    <!-- Outer Shield Silhouette -->
+    <path d="M70 10 L130 35 V95 C130 150 70 190 70 190 C70 190 10 150 10 95 V35 Z" fill="#242b33" />
+    <!-- Inner Green Bevel -->
+    <path d="M70 20 L120 42 V95 C120 140 70 175 70 175 C70 175 20 140 20 95 V42 Z" fill="#10b981" opacity="0.15" />
+    
+    <!-- Central Circular Recovery Arrow -->
+    <path d="M70 65 A30 30 0 1 1 45 80" stroke="#10b981" stroke-width="8" stroke-linecap="round" fill="none" />
+    <polygon points="45,65 45,86 64,80" fill="#10b981" />
+
+    <!-- Center Keyhole -->
+    <circle cx="70" cy="105" r="7" fill="#ffffff" />
+    <polygon points="66,105 74,105 76,125 64,125" fill="#ffffff" />
+  </g>
+</svg>

@@ -1,0 +1,343 @@
+[
+  {
+    "title": "Two Sum",
+    "description": "Given an array of integers `nums` and an integer `target`, return the **indices of the two numbers** such that they add up to `target`.\n\nYou may assume that each input would have **exactly one solution**, and you may not use the same element twice.\n\nPrint the two 0-based indices separated by a space in ascending order (`i j`).\n\n### Input Format\n- The first line contains two integers: `N` (the number of elements in the array) and `target`.\n- The second line contains `N` space-separated integers representing the array `nums`.\n\n### Output Format\n- Print two space-separated integers representing the indices.",
+    "difficulty": "easy",
+    "tags": [
+      "arrays",
+      "hash-table"
+    ],
+    "visibleTestCases": [
+      {
+        "input": "4 9\n2 7 11 15",
+        "output": "0 1",
+        "explaination": "nums[0] + nums[1] = 2 + 7 = 9, so indices are 0 1."
+      },
+      {
+        "input": "3 6\n3 2 4",
+        "output": "1 2",
+        "explaination": "nums[1] + nums[2] = 2 + 4 = 6, so indices are 1 2."
+      },
+      {
+        "input": "2 6\n3 3",
+        "output": "0 1",
+        "explaination": "nums[0] + nums[1] = 3 + 3 = 6, so indices are 0 1."
+      }
+    ],
+    "hiddenTestCases": [
+      {
+        "input": "5 10\n1 3 5 7 9",
+        "output": "1 3"
+      },
+      {
+        "input": "4 0\n-3 4 3 90",
+        "output": "0 2"
+      },
+      {
+        "input": "6 14\n1 2 5 7 9 10",
+        "output": "2 4"
+      }
+    ],
+    "startCode": [
+      {
+        "language": "python",
+        "initialCode": "import sys\n\ndef solve():\n    # Read input from standard input\n    # Write your solution here\n    pass\n\nif __name__ == '__main__':\n    solve()"
+      },
+      {
+        "language": "cpp",
+        "initialCode": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}"
+      },
+      {
+        "language": "java",
+        "initialCode": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        // Write your solution here\n    }\n}"
+      },
+      {
+        "language": "javascript",
+        "initialCode": "const fs = require('fs');\n\nfunction solve() {\n    const input = fs.readFileSync(0, 'utf-8');\n    // Write your solution here\n}\n\nsolve();"
+      }
+    ],
+    "referenceCode": [
+      {
+        "language": "python",
+        "completeCode": "import sys\n\ndef solve():\n    data = sys.stdin.read().split()\n    if not data:\n        return\n    n = int(data[0])\n    target = int(data[1])\n    nums = [int(x) for x in data[2:2+n]]\n    seen = {}\n    for i, num in enumerate(nums):\n        diff = target - num\n        if diff in seen:\n            print(f\"{seen[diff]} {i}\")\n            return\n        seen[num] = i\n\nif __name__ == '__main__':\n    solve()"
+      },
+      {
+        "language": "cpp",
+        "completeCode": "#include <iostream>\n#include <vector>\n#include <unordered_map>\nusing namespace std;\n\nint main() {\n    ios_base::sync_with_stdio(false);\n    cin.tie(NULL);\n    int n, target;\n    if (!(cin >> n >> target)) return 0;\n    vector<int> nums(n);\n    unordered_map<int, int> seen;\n    for (int i = 0; i < n; i++) {\n        cin >> nums[i];\n    }\n    for (int i = 0; i < n; i++) {\n        int diff = target - nums[i];\n        if (seen.find(diff) != seen.end()) {\n            cout << seen[diff] << \" \" << i << \"\\n\";\n            return 0;\n        }\n        seen[nums[i]] = i;\n    }\n    return 0;\n}"
+      }
+    ]
+  },
+  {
+    "title": "Valid Palindrome",
+    "description": "A phrase is a **palindrome** if, after converting all uppercase letters into lowercase letters and removing all non-alphanumeric characters, it reads the same forward and backward. Alphanumeric characters include letters and numbers.\n\nGiven a string `s`, print `true` if it is a palindrome, or `false` otherwise.\n\n### Input Format\n- A single line of text representing the string `s`.\n\n### Output Format\n- Print `true` if `s` is a palindrome, or `false` otherwise.",
+    "difficulty": "easy",
+    "tags": [
+      "strings",
+      "two-pointers"
+    ],
+    "visibleTestCases": [
+      {
+        "input": "A man, a plan, a canal: Panama",
+        "output": "true",
+        "explaination": "\"amanaplanacanalpanama\" is a palindrome."
+      },
+      {
+        "input": "race a car",
+        "output": "false",
+        "explaination": "\"raceacar\" is not a palindrome."
+      },
+      {
+        "input": " ",
+        "output": "true",
+        "explaination": "s is an empty string after removing non-alphanumeric characters, which is a palindrome."
+      }
+    ],
+    "hiddenTestCases": [
+      {
+        "input": "0P",
+        "output": "false"
+      },
+      {
+        "input": "No 'x' in Nixon",
+        "output": "true"
+      },
+      {
+        "input": "Was it a car or a cat I saw?",
+        "output": "true"
+      }
+    ],
+    "startCode": [
+      {
+        "language": "python",
+        "initialCode": "import sys\n\ndef solve():\n    # Read input from standard input\n    # Write your solution here\n    pass\n\nif __name__ == '__main__':\n    solve()"
+      },
+      {
+        "language": "cpp",
+        "initialCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}"
+      },
+      {
+        "language": "java",
+        "initialCode": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        // Write your solution here\n    }\n}"
+      },
+      {
+        "language": "javascript",
+        "initialCode": "const fs = require('fs');\n\nfunction solve() {\n    const input = fs.readFileSync(0, 'utf-8');\n    // Write your solution here\n}\n\nsolve();"
+      }
+    ],
+    "referenceCode": [
+      {
+        "language": "python",
+        "completeCode": "import sys\n\ndef solve():\n    s = sys.stdin.read().rstrip('\\r\\n')\n    cleaned = [c.lower() for c in s if c.isalnum()]\n    print('true' if cleaned == cleaned[::-1] else 'false')\n\nif __name__ == '__main__':\n    solve()"
+      },
+      {
+        "language": "cpp",
+        "completeCode": "#include <iostream>\n#include <string>\n#include <cctype>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    ios_base::sync_with_stdio(false);\n    cin.tie(NULL);\n    string s;\n    if (!getline(cin, s)) {\n        cout << \"true\\n\";\n        return 0;\n    }\n    string cleaned = \"\";\n    for (char c : s) {\n        if (isalnum((unsigned char)c)) {\n            cleaned += tolower((unsigned char)c);\n        }\n    }\n    string rev = cleaned;\n    reverse(rev.begin(), rev.end());\n    cout << (cleaned == rev ? \"true\" : \"false\") << \"\\n\";\n    return 0;\n}"
+      }
+    ]
+  },
+  {
+    "title": "Maximum Subarray",
+    "description": "Given an integer array `nums`, find the subarray with the largest sum, and print its sum.\n\nA **subarray** is a contiguous non-empty sequence of elements within an array.\n\n### Input Format\n- The first line contains an integer `N`, the number of elements in the array.\n- The second line contains `N` space-separated integers representing `nums`.\n\n### Output Format\n- Print a single integer representing the maximum subarray sum.",
+    "difficulty": "medium",
+    "tags": [
+      "arrays",
+      "dynamic-programming"
+    ],
+    "visibleTestCases": [
+      {
+        "input": "9\n-2 1 -3 4 -1 2 1 -5 4",
+        "output": "6",
+        "explaination": "The subarray [4, -1, 2, 1] has the largest sum 6."
+      },
+      {
+        "input": "1\n1",
+        "output": "1",
+        "explaination": "The subarray [1] has the largest sum 1."
+      },
+      {
+        "input": "5\n5 4 -1 7 8",
+        "output": "23",
+        "explaination": "The subarray [5, 4, -1, 7, 8] has the largest sum 23."
+      }
+    ],
+    "hiddenTestCases": [
+      {
+        "input": "5\n-1 -2 -3 -4 -5",
+        "output": "-1"
+      },
+      {
+        "input": "4\n-2 -1 -3 -4",
+        "output": "-1"
+      },
+      {
+        "input": "6\n-2 3 2 -1 4 -5",
+        "output": "8"
+      }
+    ],
+    "startCode": [
+      {
+        "language": "python",
+        "initialCode": "import sys\n\ndef solve():\n    # Read input from standard input\n    # Write your solution here\n    pass\n\nif __name__ == '__main__':\n    solve()"
+      },
+      {
+        "language": "cpp",
+        "initialCode": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}"
+      },
+      {
+        "language": "java",
+        "initialCode": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        // Write your solution here\n    }\n}"
+      },
+      {
+        "language": "javascript",
+        "initialCode": "const fs = require('fs');\n\nfunction solve() {\n    const input = fs.readFileSync(0, 'utf-8');\n    // Write your solution here\n}\n\nsolve();"
+      }
+    ],
+    "referenceCode": [
+      {
+        "language": "python",
+        "completeCode": "import sys\n\ndef solve():\n    data = sys.stdin.read().split()\n    if not data:\n        return\n    n = int(data[0])\n    nums = [int(x) for x in data[1:1+n]]\n    cur = mx = nums[0]\n    for x in nums[1:]:\n        cur = max(x, cur + x)\n        mx = max(mx, cur)\n    print(mx)\n\nif __name__ == '__main__':\n    solve()"
+      },
+      {
+        "language": "cpp",
+        "completeCode": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    ios_base::sync_with_stdio(false);\n    cin.tie(NULL);\n    int n;\n    if (!(cin >> n) || n <= 0) return 0;\n    vector<long long> nums(n);\n    for (int i = 0; i < n; i++) cin >> nums[i];\n    long long cur = nums[0], mx = nums[0];\n    for (int i = 1; i < n; i++) {\n        cur = max(nums[i], cur + nums[i]);\n        mx = max(mx, cur);\n    }\n    cout << mx << \"\\n\";\n    return 0;\n}"
+      }
+    ]
+  },
+  {
+    "title": "Longest Substring Without Repeating Characters",
+    "description": "Given a string `s`, find the length of the **longest substring** without repeating characters.\n\nA **substring** is a contiguous non-empty sequence of characters within a string.\n\n### Input Format\n- A single line containing the string `s`.\n\n### Output Format\n- Print a single integer representing the length of the longest substring without duplicate characters.",
+    "difficulty": "medium",
+    "tags": [
+      "strings",
+      "hash-table",
+      "sliding-window"
+    ],
+    "visibleTestCases": [
+      {
+        "input": "abcabcbb",
+        "output": "3",
+        "explaination": "The answer is 'abc', with the length of 3."
+      },
+      {
+        "input": "bbbbb",
+        "output": "1",
+        "explaination": "The answer is 'b', with the length of 1."
+      },
+      {
+        "input": "pwwkew",
+        "output": "3",
+        "explaination": "The answer is 'wke', with the length of 3."
+      }
+    ],
+    "hiddenTestCases": [
+      {
+        "input": "",
+        "output": "0"
+      },
+      {
+        "input": "dvdf",
+        "output": "3"
+      },
+      {
+        "input": "abcdefghijklmnopqrstuvwxyz",
+        "output": "26"
+      }
+    ],
+    "startCode": [
+      {
+        "language": "python",
+        "initialCode": "import sys\n\ndef solve():\n    # Read input from standard input\n    # Write your solution here\n    pass\n\nif __name__ == '__main__':\n    solve()"
+      },
+      {
+        "language": "cpp",
+        "initialCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}"
+      },
+      {
+        "language": "java",
+        "initialCode": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        // Write your solution here\n    }\n}"
+      },
+      {
+        "language": "javascript",
+        "initialCode": "const fs = require('fs');\n\nfunction solve() {\n    const input = fs.readFileSync(0, 'utf-8');\n    // Write your solution here\n}\n\nsolve();"
+      }
+    ],
+    "referenceCode": [
+      {
+        "language": "python",
+        "completeCode": "import sys\n\ndef solve():\n    s = sys.stdin.read().rstrip('\\r\\n')\n    idx = {}\n    mx = start = 0\n    for i, c in enumerate(s):\n        if c in idx and idx[c] >= start:\n            start = idx[c] + 1\n        idx[c] = i\n        mx = max(mx, i - start + 1)\n    print(mx)\n\nif __name__ == '__main__':\n    solve()"
+      },
+      {
+        "language": "cpp",
+        "completeCode": "#include <iostream>\n#include <string>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    ios_base::sync_with_stdio(false);\n    cin.tie(NULL);\n    string s;\n    if (!getline(cin, s)) {\n        cout << 0 << \"\\n\";\n        return 0;\n    }\n    vector<int> idx(256, -1);\n    int mx = 0, start = 0;\n    for (int i = 0; i < (int)s.length(); i++) {\n        unsigned char c = (unsigned char)s[i];\n        if (idx[c] >= start) start = idx[c] + 1;\n        idx[c] = i;\n        mx = max(mx, i - start + 1);\n    }\n    cout << mx << \"\\n\";\n    return 0;\n}"
+      }
+    ]
+  },
+  {
+    "title": "Coin Change",
+    "description": "You are given an integer array `coins` representing coins of different denominations and an integer `amount` representing a total amount of money.\n\nReturn the **fewest number of coins** that you need to make up that amount. If that amount of money cannot be made up by any combination of the coins, print `-1`.\n\nYou may assume that you have an infinite number of each kind of coin.\n\n### Input Format\n- The first line contains two integers: `N` (number of coin denominations) and `amount`.\n- The second line contains `N` space-separated integers representing `coins`.\n\n### Output Format\n- Print a single integer representing the fewest coins needed, or `-1`.",
+    "difficulty": "hard",
+    "tags": [
+      "dynamic-programming",
+      "breadth-first-search"
+    ],
+    "visibleTestCases": [
+      {
+        "input": "3 11\n1 2 5",
+        "output": "3",
+        "explaination": "11 = 5 + 5 + 1 (3 coins)."
+      },
+      {
+        "input": "1 3\n2",
+        "output": "-1",
+        "explaination": "The amount of 3 cannot be formed using only coins of 2."
+      },
+      {
+        "input": "1 0\n1",
+        "output": "0",
+        "explaination": "0 amount requires 0 coins."
+      }
+    ],
+    "hiddenTestCases": [
+      {
+        "input": "4 6249\n186 419 83 408",
+        "output": "20"
+      },
+      {
+        "input": "3 7\n2 4 6",
+        "output": "-1"
+      },
+      {
+        "input": "3 100\n1 5 10",
+        "output": "10"
+      }
+    ],
+    "startCode": [
+      {
+        "language": "python",
+        "initialCode": "import sys\n\ndef solve():\n    # Read input from standard input\n    # Write your solution here\n    pass\n\nif __name__ == '__main__':\n    solve()"
+      },
+      {
+        "language": "cpp",
+        "initialCode": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}"
+      },
+      {
+        "language": "java",
+        "initialCode": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        // Write your solution here\n    }\n}"
+      },
+      {
+        "language": "javascript",
+        "initialCode": "const fs = require('fs');\n\nfunction solve() {\n    const input = fs.readFileSync(0, 'utf-8');\n    // Write your solution here\n}\n\nsolve();"
+      }
+    ],
+    "referenceCode": [
+      {
+        "language": "python",
+        "completeCode": "import sys\n\ndef solve():\n    data = sys.stdin.read().split()\n    if not data:\n        return\n    n = int(data[0])\n    amount = int(data[1])\n    coins = [int(x) for x in data[2:2+n]]\n    if amount == 0:\n        print(0)\n        return\n    dp = [float('inf')] * (amount + 1)\n    dp[0] = 0\n    for c in coins:\n        for x in range(c, amount + 1):\n            if dp[x - c] + 1 < dp[x]:\n                dp[x] = dp[x - c] + 1\n    print(dp[amount] if dp[amount] != float('inf') else -1)\n\nif __name__ == '__main__':\n    solve()"
+      },
+      {
+        "language": "cpp",
+        "completeCode": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    ios_base::sync_with_stdio(false);\n    cin.tie(NULL);\n    int n, amount;\n    if (!(cin >> n >> amount)) return 0;\n    vector<int> coins(n);\n    for (int i = 0; i < n; i++) cin >> coins[i];\n    if (amount == 0) { cout << 0 << \"\\n\"; return 0; }\n    const int INF = 1e9;\n    vector<int> dp(amount + 1, INF);\n    dp[0] = 0;\n    for (int c : coins) {\n        for (int x = c; x <= amount; x++) {\n            dp[x] = min(dp[x], dp[x - c] + 1);\n        }\n    }\n    cout << (dp[amount] >= INF ? -1 : dp[amount]) << \"\\n\";\n    return 0;\n}"
+      }
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="chestTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="chestBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="goldLock" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+  </defs>
+
+  <!-- Isometric Base -->
+  <polygon points="60,20 100,42 60,64 20,42" fill="url(#chestTop)" opacity="0.9" />
+  <polygon points="20,42 60,64 60,95 20,73" fill="url(#chestBody)" />
+  <polygon points="100,42 60,64 60,95 100,73" fill="#0f172a" />
+
+  <!-- Neon Seam Borders -->
+  <polyline points="20,42 60,64 100,42" stroke="#38bdf8" stroke-width="2" />
+  <polyline points="60,64 60,95" stroke="#38bdf8" stroke-width="2" />
+  <polyline points="20,73 60,95 100,73" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="3,3" />
+
+  <!-- Floating Holographic Lock Emblem -->
+  <circle cx="60" cy="58" r="16" fill="#0284c7" fill-opacity="0.2" />
+  <circle cx="60" cy="58" r="12" fill="url(#goldLock)" />
+  <!-- Shackle -->
+  <path d="M 54 54 A 6 6 0 0 1 66 54" stroke="#ffffff" stroke-width="2.5" fill="none" stroke-linecap="round" />
+  <!-- Keyhole -->
+  <circle cx="60" cy="57" r="2" fill="#1e293b" />
+  <polygon points="59,57 61,57 62,62 58,62" fill="#1e293b" />
+</svg>

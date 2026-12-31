@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Allow: /practice
+Allow: /leaderboard
+Allow: /contests
+Disallow: /admin
+Disallow: /profile
+Disallow: /submissions
+
+# Replace with your deployed domain once live
+Sitemap: https://kunaicode.vercel.app/sitemap.xml

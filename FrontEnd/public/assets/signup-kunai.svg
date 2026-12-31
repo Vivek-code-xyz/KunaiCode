@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <!-- Soft aura circles -->
+  <circle cx="190" cy="180" r="140" fill="#10b981" opacity="0.07" />
+  <circle cx="190" cy="180" r="105" fill="#10b981" opacity="0.08" />
+  <circle cx="80" cy="120" r="5" fill="#10b981" opacity="0.25" />
+  <circle cx="85" cy="225" r="3.5" fill="#10b981" opacity="0.25" />
+  <circle cx="300" cy="200" r="7" fill="#10b981" opacity="0.35" />
+
+  <!-- Dagger angled from top-right to bottom-left -->
+  <g transform="rotate(-40 190 190) translate(190, 80)">
+    <!-- BLADE -->
+    <!-- Blade left dark facet -->
+    <polygon points="0,170 -42,85 0,30" fill="#262d35" />
+    <!-- Blade right light facet -->
+    <polygon points="0,170 42,85 0,30" fill="#38434f" />
+    
+    <!-- Inner faceted green geometric accents -->
+    <polygon points="0,170 -18,105 0,60" fill="#059669" />
+    <polygon points="0,170 20,105 0,60" fill="#10b981" />
+    <polygon points="0,60 -18,105 0,125" fill="#34d399" opacity="0.9" />
+
+    <!-- Blade collar / guard -->
+    <rect x="-16" y="22" width="32" height="10" rx="3" fill="#1f2937" />
+
+    <!-- HANDLE -->
+    <!-- Handle base -->
+    <rect x="-10" y="-55" width="20" height="80" rx="4" fill="#1f2937" />
+    <!-- Handle green wrapped ribbons -->
+    <path d="M-10,-45 L10,-35 L10,-27 L-10,-37 Z" fill="#10b981" />
+    <path d="M-10,-25 L10,-15 L10,-7 L-10,-17 Z" fill="#10b981" />
+    <path d="M-10,-5 L10,5 L10,13 L-10,3 Z" fill="#10b981" />
+    <path d="M-10,12 L10,22 L10,26 L-10,16 Z" fill="#059669" />
+
+    <!-- POMMEL RING -->
+    <circle cx="0" cy="-70" r="18" fill="none" stroke="#1f2937" stroke-width="9" />
+    <circle cx="0" cy="-70" r="18" fill="none" stroke="#374151" stroke-width="3" />
+  </g>
+</svg>

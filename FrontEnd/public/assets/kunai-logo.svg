@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <!-- Main vibrant emerald green gradient -->
+    <linearGradient id="kc-green-main" x1="32" y1="104" x2="96" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="55%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+
+    <!-- Deeper emerald shadow gradient for 3D blade facet -->
+    <linearGradient id="kc-green-deep" x1="56" y1="80" x2="96" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#065f46" />
+      <stop offset="100%" stop-color="#047857" />
+    </linearGradient>
+
+    <!-- Accent teal-mint gradient for code brackets -->
+    <linearGradient id="kc-bracket" x1="0" y1="32" x2="128" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2dd4bf" />
+      <stop offset="100%" stop-color="#0d9488" />
+    </linearGradient>
+  </defs>
+
+  <!-- Code brackets < > with clear separation from the Kunai -->
+  <path
+    d="M27 42 L6 64 L27 86"
+    stroke="url(#kc-bracket)"
+    stroke-width="9.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M101 42 L122 64 L101 86"
+    stroke="url(#kc-bracket)"
+    stroke-width="9.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Kunai pommel ring -->
+  <circle cx="42" cy="95" r="8.5" stroke="url(#kc-green-main)" stroke-width="6" />
+
+  <!-- Kunai handle -->
+  <path
+    d="M48.5 88.5 L60 77"
+    stroke="url(#kc-green-deep)"
+    stroke-width="8.5"
+    stroke-linecap="butt"
+  />
+  <path
+    d="M49 83 L55 89 M53 79 L59 85 M57 75 L63 81"
+    stroke="#6ee7b7"
+    stroke-width="2.2"
+    stroke-linecap="round"
+  />
+
+  <!-- Kunai crossguard -->
+  <path
+    d="M53.5 70.5 L66.5 83.5"
+    stroke="url(#kc-green-main)"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+
+  <!-- Kunai blade: centered between brackets with clear breathing room -->
+  <polygon points="59,72 64,45 93,22 63,76" fill="url(#kc-green-main)" />
+  <polygon points="63,76 93,22 81,64 63,76" fill="url(#kc-green-deep)" />
+</svg>

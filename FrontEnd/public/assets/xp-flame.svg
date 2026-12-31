@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="flameOuter" x1="0%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#fbbf24" />
+    </linearGradient>
+    <linearGradient id="flameInner" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+  </defs>
+
+  <!-- Glowing Outer Flame -->
+  <path d="M 50 10 C 58 24 72 36 72 56 C 72 72 62 86 50 88 C 38 86 28 72 28 56 C 28 42 36 32 42 22 C 43 32 48 38 52 38 C 52 28 50 20 50 10 Z" fill="url(#flameOuter)" />
+
+  <!-- Isometric Facet Highlight -->
+  <path d="M 50 10 C 58 24 72 36 72 56 C 72 72 62 86 50 88 Z" fill="#000000" fill-opacity="0.1" />
+
+  <!-- Core Neon Energy -->
+  <path d="M 50 36 C 54 44 60 52 60 64 C 60 74 54 82 50 83 C 46 82 40 74 40 64 C 40 54 44 46 48 40 C 49 46 51 48 53 48 C 52 42 51 38 50 36 Z" fill="url(#flameInner)" />
+</svg>

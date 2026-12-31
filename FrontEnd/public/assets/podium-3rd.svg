@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="bronzePodium" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fdba74" />
+      <stop offset="50%" stop-color="#c2410c" />
+      <stop offset="100%" stop-color="#7c2d12" />
+    </linearGradient>
+  </defs>
+  <!-- Medal -->
+  <circle cx="50" cy="40" r="18" fill="url(#bronzePodium)" />
+  <circle cx="50" cy="40" r="14" fill="#1e293b" />
+  <text x="50" y="45" font-size="14" font-weight="900" fill="#fdba74" text-anchor="middle">3</text>
+  <!-- Ribbons -->
+  <polygon points="40,24 45,10 50,22" fill="#ea580c" />
+  <polygon points="60,24 55,10 50,22" fill="#c2410c" />
+  <!-- Base Pedestal -->
+  <polygon points="50,68 76,78 50,88 24,78" fill="#c2410c" />
+  <polygon points="24,78 50,88 50,94 24,84" fill="#9a3412" />
+  <polygon points="76,78 50,88 50,94 76,84" fill="#7c2d12" />
+</svg>

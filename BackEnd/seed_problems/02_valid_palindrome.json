@@ -1,0 +1,68 @@
+{
+  "title": "Valid Palindrome",
+  "description": "A phrase is a **palindrome** if, after converting all uppercase letters into lowercase letters and removing all non-alphanumeric characters, it reads the same forward and backward. Alphanumeric characters include letters and numbers.\n\nGiven a string `s`, print `true` if it is a palindrome, or `false` otherwise.\n\n### Input Format\n- A single line of text representing the string `s`.\n\n### Output Format\n- Print `true` if `s` is a palindrome, or `false` otherwise.",
+  "difficulty": "easy",
+  "tags": [
+    "strings",
+    "two-pointers"
+  ],
+  "visibleTestCases": [
+    {
+      "input": "A man, a plan, a canal: Panama",
+      "output": "true",
+      "explaination": "\"amanaplanacanalpanama\" is a palindrome."
+    },
+    {
+      "input": "race a car",
+      "output": "false",
+      "explaination": "\"raceacar\" is not a palindrome."
+    },
+    {
+      "input": " ",
+      "output": "true",
+      "explaination": "s is an empty string after removing non-alphanumeric characters, which is a palindrome."
+    }
+  ],
+  "hiddenTestCases": [
+    {
+      "input": "0P",
+      "output": "false"
+    },
+    {
+      "input": "No 'x' in Nixon",
+      "output": "true"
+    },
+    {
+      "input": "Was it a car or a cat I saw?",
+      "output": "true"
+    }
+  ],
+  "startCode": [
+    {
+      "language": "python",
+      "initialCode": "import sys\n\ndef solve():\n    # Read input from standard input\n    # Write your solution here\n    pass\n\nif __name__ == '__main__':\n    solve()"
+    },
+    {
+      "language": "cpp",
+      "initialCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    // Write your solution here\n    return 0;\n}"
+    },
+    {
+      "language": "java",
+      "initialCode": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        // Write your solution here\n    }\n}"
+    },
+    {
+      "language": "javascript",
+      "initialCode": "const fs = require('fs');\n\nfunction solve() {\n    const input = fs.readFileSync(0, 'utf-8');\n    // Write your solution here\n}\n\nsolve();"
+    }
+  ],
+  "referenceCode": [
+    {
+      "language": "python",
+      "completeCode": "import sys\n\ndef solve():\n    s = sys.stdin.read().rstrip('\\r\\n')\n    cleaned = [c.lower() for c in s if c.isalnum()]\n    print('true' if cleaned == cleaned[::-1] else 'false')\n\nif __name__ == '__main__':\n    solve()"
+    },
+    {
+      "language": "cpp",
+      "completeCode": "#include <iostream>\n#include <string>\n#include <cctype>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    ios_base::sync_with_stdio(false);\n    cin.tie(NULL);\n    string s;\n    if (!getline(cin, s)) {\n        cout << \"true\\n\";\n        return 0;\n    }\n    string cleaned = \"\";\n    for (char c : s) {\n        if (isalnum((unsigned char)c)) {\n            cleaned += tolower((unsigned char)c);\n        }\n    }\n    string rev = cleaned;\n    reverse(rev.begin(), rev.end());\n    cout << (cleaned == rev ? \"true\" : \"false\") << \"\\n\";\n    return 0;\n}"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" fill="none">
+  <defs>
+    <!-- Emerald Gradients for Trophy -->
+    <linearGradient id="emeraldTrophy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="50%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#047857" />
+    </linearGradient>
+    <linearGradient id="pedestalGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2d3748" />
+      <stop offset="100%" stop-color="#1a202c" />
+    </linearGradient>
+    <linearGradient id="pedestalTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#374151" />
+      <stop offset="100%" stop-color="#1f2937" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f2937" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+  </defs>
+
+  <!-- Left Floating Code Card -->
+  <g transform="translate(60, 60) rotate(-6)">
+    <rect width="90" height="55" rx="8" fill="url(#cardGrad)" stroke="#374151" stroke-width="1.5" />
+    <!-- Code Lines -->
+    <rect x="12" y="14" width="36" height="4" rx="2" fill="#10b981" opacity="0.9" />
+    <rect x="12" y="22" width="60" height="3" rx="1.5" fill="#9ca3af" opacity="0.6" />
+    <rect x="20" y="29" width="45" height="3" rx="1.5" fill="#9ca3af" opacity="0.6" />
+    <rect x="20" y="36" width="30" height="3" rx="1.5" fill="#34d399" opacity="0.8" />
+    <rect x="12" y="43" width="22" height="3" rx="1.5" fill="#9ca3af" opacity="0.6" />
+  </g>
+
+  <!-- Left Lower Code Snippet Tag -->
+  <g transform="translate(75, 145) rotate(4)">
+    <rect width="70" height="44" rx="7" fill="url(#cardGrad)" stroke="#374151" stroke-width="1.5" />
+    <!-- Code Bracket Symbol -->
+    <path d="M 28 17 L 22 22 L 28 27" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 42 17 L 48 22 L 42 27" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="37" y1="16" x2="33" y2="28" stroke="#10b981" stroke-width="2" stroke-linecap="round" />
+  </g>
+
+  <!-- Podium Center & Steps -->
+  <!-- Left Step (2nd) -->
+  <path d="M 120 220 L 190 200 L 190 280 L 120 280 Z" fill="url(#pedestalGrad)" />
+  <polygon points="120,220 190,200 230,210 160,230" fill="url(#pedestalTop)" />
+  
+  <!-- Right Step (3rd) -->
+  <path d="M 310 210 L 380 230 L 380 280 L 310 280 Z" fill="url(#pedestalGrad)" />
+  <polygon points="270,200 340,210 380,230 310,220" fill="url(#pedestalTop)" />
+
+  <!-- Center Step (1st / Champion) -->
+  <path d="M 175 180 L 325 180 L 325 280 L 175 280 Z" fill="url(#pedestalGrad)" />
+  <polygon points="175,180 325,180 345,195 155,195" fill="url(#pedestalTop)" />
+  <!-- Center Podium Front Plate -->
+  <rect x="180" y="195" width="140" height="85" fill="#18202b" rx="2" />
+  <line x1="180" y1="195" x2="320" y2="195" stroke="#374151" stroke-width="1.5" />
+
+  <!-- Checkered Finish Flag Pole & Banner -->
+  <g transform="translate(325, 30)">
+    <!-- Flagpole -->
+    <rect x="18" y="0" width="5" height="200" rx="2.5" fill="#9ca3af" />
+    <circle cx="20.5" cy="0" r="4.5" fill="#10b981" />
+    <!-- Checkered Banner -->
+    <g transform="translate(23, 10)">
+      <!-- Row 1 -->
+      <rect x="0" y="0" width="16" height="15" fill="#ffffff" />
+      <rect x="16" y="0" width="16" height="15" fill="#4b5563" />
+      <rect x="32" y="0" width="16" height="15" fill="#ffffff" />
+      <rect x="48" y="0" width="16" height="15" fill="#4b5563" />
+      <!-- Row 2 -->
+      <rect x="0" y="15" width="16" height="15" fill="#4b5563" />
+      <rect x="16" y="15" width="16" height="15" fill="#ffffff" />
+      <rect x="32" y="15" width="16" height="15" fill="#4b5563" />
+      <rect x="48" y="15" width="16" height="15" fill="#ffffff" />
+      <!-- Row 3 -->
+      <rect x="0" y="30" width="16" height="15" fill="#ffffff" />
+      <rect x="16" y="30" width="16" height="15" fill="#4b5563" />
+      <rect x="32" y="30" width="16" height="15" fill="#ffffff" />
+      <rect x="48" y="30" width="16" height="15" fill="#4b5563" />
+    </g>
+  </g>
+
+  <!-- Right Floating Analytics Chart Card -->
+  <g transform="translate(360, 140) rotate(5)">
+    <rect width="85" height="55" rx="8" fill="url(#cardGrad)" stroke="#374151" stroke-width="1.5" />
+    <!-- Chart Bars -->
+    <rect x="15" y="35" width="9" height="10" rx="2" fill="#059669" />
+    <rect x="28" y="27" width="9" height="18" rx="2" fill="#10b981" />
+    <rect x="41" y="20" width="9" height="25" rx="2" fill="#34d399" />
+    <rect x="54" y="13" width="9" height="32" rx="2" fill="#6ee7b7" />
+  </g>
+
+  <!-- Grand Emerald Trophy (Centerpiece) -->
+  <g transform="translate(195, 45)">
+    <!-- Left Trophy Handle -->
+    <path d="M 12 25 C -15 25 -15 65 12 75 L 12 65 C -3 57 -3 38 12 35 Z" fill="url(#emeraldDark)" />
+    <!-- Right Trophy Handle -->
+    <path d="M 98 25 C 125 25 125 65 98 75 L 98 65 C 113 57 113 38 98 35 Z" fill="url(#emeraldDark)" />
+
+    <!-- Trophy Cup Body -->
+    <path d="M 10 15 L 100 15 C 95 65 75 95 55 95 C 35 95 15 65 10 15 Z" fill="url(#emeraldTrophy)" />
+    <!-- Trophy Lip / Rim -->
+    <ellipse cx="55" cy="15" rx="45" ry="7" fill="#34d399" />
+
+    <!-- Stem & Base -->
+    <path d="M 48 95 L 62 95 L 60 120 L 50 120 Z" fill="url(#emeraldDark)" />
+    <path d="M 38 120 L 72 120 L 76 135 L 34 135 Z" fill="url(#emeraldTrophy)" />
+    <ellipse cx="55" cy="135" rx="25" ry="4" fill="#059669" />
+
+    <!-- Ninja Kunai Emblem on Trophy Face -->
+    <g transform="translate(55, 50)">
+      <!-- Kunai Blade -->
+      <polygon points="0,-16 6,-2 0,16 -6,-2" fill="#ffffff" opacity="0.95" />
+      <polygon points="0,-16 6,-2 0,16 0,-2" fill="#e2e8f0" opacity="0.8" />
+      <!-- Kunai Ring Handle -->
+      <circle cx="0" cy="22" r="4.5" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.95" />
+      <line x1="0" y1="16" x2="0" y2="18" stroke="#ffffff" stroke-width="2" />
+    </g>
+  </g>
+
+  <!-- Floating Emerald Code Sparks / Ninjutsu Particles -->
+  <circle cx="160" cy="80" r="2.5" fill="#34d399" opacity="0.7" />
+  <circle cx="180" cy="45" r="2" fill="#10b981" opacity="0.8" />
+  <circle cx="320" cy="75" r="3" fill="#34d399" opacity="0.6" />
+  <circle cx="350" cy="115" r="2" fill="#6ee7b7" opacity="0.8" />
+  <circle cx="140" cy="135" r="2" fill="#10b981" opacity="0.7" />
+  <circle cx="370" cy="65" r="2.5" fill="#34d399" opacity="0.7" />
+  <rect x="135" y="105" width="4" height="4" rx="1" fill="#10b981" opacity="0.6" transform="rotate(25 137 107)" />
+  <rect x="345" y="95" width="4" height="4" rx="1" fill="#34d399" opacity="0.7" transform="rotate(45 347 97)" />
+</svg>

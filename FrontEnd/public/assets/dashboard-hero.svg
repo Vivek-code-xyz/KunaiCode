@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none">
+  <!-- Subtle flat background blob -->
+  <ellipse cx="230" cy="140" rx="140" ry="80" fill="#e8f7ee" />
+  
+  <!-- Desk surface -->
+  <rect x="70" y="195" width="280" height="8" rx="4" fill="#e2e8f0" />
+  
+  <!-- Potted Plant on Desk -->
+  <path d="M305 195 L310 170 L330 170 L335 195 Z" fill="#94a3b8" />
+  <path d="M320 170 Q310 145 295 140 Q315 152 320 170 Z" fill="#10b981" />
+  <path d="M320 170 Q325 130 338 132 Q332 150 320 170 Z" fill="#059669" />
+  <path d="M320 170 Q335 150 348 152 Q335 162 320 170 Z" fill="#34d399" />
+  
+  <!-- Floating Code Badge </> -->
+  <rect x="270" y="45" width="56" height="38" rx="10" fill="#334155" />
+  <path d="M285 64 L278 69 L285 74" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M294 62 L290 76" stroke="#10b981" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M299 64 L306 69 L299 74" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Character -->
+  <!-- Chair back -->
+  <rect x="145" y="105" width="16" height="90" rx="8" fill="#64748b" />
+  <rect x="135" y="175" width="35" height="10" rx="4" fill="#475569" />
+  
+  <!-- Person Torso -->
+  <path d="M175 140 C175 125 210 125 215 140 L218 195 L170 195 Z" fill="#334155" />
+  
+  <!-- Head & Hair -->
+  <circle cx="195" cy="100" r="16" fill="#fbcfe8" />
+  <!-- Hair -->
+  <path d="M182 98 C182 82 208 80 212 92 C212 96 208 102 206 103 C200 95 190 95 182 98 Z" fill="#1e293b" />
+  
+  <!-- Arm & Hands -->
+  <path d="M190 145 Q210 160 230 172" stroke="#334155" stroke-width="12" stroke-linecap="round" />
+  <circle cx="232" cy="172" r="5" fill="#fbcfe8" />
+  
+  <!-- Laptop -->
+  <!-- Screen -->
+  <polygon points="230,140 270,140 265,182 225,182" fill="#0f172a" />
+  <polygon points="232,143 267,143 263,179 228,179" fill="#1e293b" />
+  <!-- Screen detail / logo -->
+  <circle cx="248" cy="161" r="3" fill="#10b981" />
+  <!-- Base -->
+  <polygon points="218,185 272,185 275,190 215,190" fill="#94a3b8" />
+</svg>

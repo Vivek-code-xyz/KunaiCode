@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="scrollGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect x="25" y="15" width="50" height="70" rx="6" fill="#1e293b" stroke="url(#scrollGrad)" stroke-width="4"/>
+  <rect x="18" y="10" width="14" height="80" rx="7" fill="url(#scrollGrad)"/>
+  <rect x="68" y="10" width="14" height="80" rx="7" fill="url(#scrollGrad)"/>
+  <line x1="38" y1="35" x2="62" y2="35" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+  <line x1="38" y1="48" x2="62" y2="48" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+  <line x1="38" y1="61" x2="54" y2="61" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+</svg>
